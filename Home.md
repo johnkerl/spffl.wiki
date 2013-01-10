@@ -61,7 +61,7 @@ Residue class rings for polynomials with coefficients in F_q (finite fields when
 
 # Data types in detail
 ```
-C++ data type	spiff prefix	Notation	Description
+C++ data type	spiff prefix	Notation	      Description
  
 int             z               Z                     Ring
 bit_t           f2              Z/<2>=F_2             Residue  field, p=2
