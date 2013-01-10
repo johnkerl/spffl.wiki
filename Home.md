@@ -1,9 +1,4 @@
-.
-# What is SPFFL?
 SPFFL (pronounced _spiffle_) is a small-prime finite-field library, where small means 32 bits or less. Polynomials may have arbitrary degree, as limited by machine resources.
-
-# Where is SPFFL?
-https://github.com/johnkerl/spffl
 
 # Why SPFFL?
 There are numerous other software packages for doing arithmetic over finite fields, e.g. Pari/GP, Shoup's NTL, Mathematica, etc. Pluses and minuses of SPFFL are as follows:
