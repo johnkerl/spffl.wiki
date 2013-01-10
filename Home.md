@@ -185,8 +185,7 @@ bash$ spiff f2pmtbl 13 .
 
 ```
 m=13
-for r in `spiff f2pmlist -a $m`
-do
+for r in `spiff f2pmlist -a $m`; do
 	spiff f2pmchpol $m $r
 done
 
