@@ -151,7 +151,6 @@ ratcanon .    .    .    .    .    .     .     .    .    .     .
 ```
 
 # Examples
-(To do: many more.)
 ```
 bash$ f=`spiff f2pop 2 ^ 64 - 2`
 ```
