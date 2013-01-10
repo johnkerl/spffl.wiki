@@ -1,4 +1,4 @@
-SPFFL
+
 
 # What is SPFFL?
 SPFFL (pronounced _spiffle_) is a small-prime finite-field library, where small means 32 bits or less. Polynomials may have arbitrary degree, as limited by machine resources.
