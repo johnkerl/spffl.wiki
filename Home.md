@@ -20,10 +20,8 @@ Script file:
         #!/bin/sh
         p=7
         elements="`spiff fplist -a $p`"
-        for a in $elements
-        do
-                for b in $elements
-                do
+        for a in $elements; do
+                for b in $elements; do
                         c=`spiff fpop $p $a . $b`
                         echo -n " $c"
                 done
