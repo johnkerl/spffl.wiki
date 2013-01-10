@@ -8,12 +8,12 @@ There are numerous other software packages for doing arithmetic over finite fiel
 * Special cases are made for _p_=2. This increases computation speed, and also permits an even more compact, hexadecimal I/O format.
 * SPFFL aims for reasonable performance, but clarity of implementation is just as important. You will not find cutting-edge algorithms implemented here. SPFFL grew out of my desire for a simple desk calculator (cf. the Unix `bc` command) which would support finite-field arithmetic. Its main purpose remains that of automating simple computations.
 * Unlike Shoup's NTL, there is no global modulus: each intmod or polymod has its own modulus, leading to a more elegant user experience.
-* I limit _p_ to 32 bits. This reduces required storage space, and also removes the need for third-party (or my own) arbitrary-precision integer arithmetic, along with the concomitant hard problem of factoring large integers. Any prime of 32 bits or less will have a prime factor of 16 bits or less. There are 6542 primes of 16 bits or less, which may be stored in a table. Thus, 32-bit integer factorization is trivial. The down side of this is that SPFFL is unsuitable for finite fields *F*_p_ for large p, e.g. in cryptographic applications.
+* I limit _p_ to 32 bits. This reduces required storage space, and also removes the need for third-party (or my own) arbitrary-precision integer arithmetic, along with the concomitant hard problem of factoring large integers. Any prime of 32 bits or less will have a prime factor of 16 bits or less. There are 6542 primes of 16 bits or less, which may be stored in a table. Thus, 32-bit integer factorization is trivial. The down side of this is that SPFFL is unsuitable for finite fields F_p for large p, e.g. in cryptographic applications.
 * SPFFL does use dynamic memory allocation, which permits arbitrary-degree polynomials (as limited by machine resources). However, it cleans up after itself as it runs, via properly coded constructors and destructors, so it has no need for garbage collection, user tweaking via `allocatemem()` calls, etc.
 * Unlike computer-algebra tools such as Mathematica, Maple, or GAP, SPFFL is not monolithic, and does not have startup time measured in multiple seconds. Thus, it permits shell scripting in which executables are repeatedly invoked.
 * Since the source code is my own, I can make it run on any platform I port it to, and I do not need to pay license fees.
 * SPFFL's data types are not recursive. If you want to make a matrix of matrices, or use triple field extensions, you must create new C++ classes.
-* SPFFL has no scripting language of its own. While SPFFL is a subroutine library, there is also a `spiff` executable which provides a command-line interface to most routines. `spiff` includes a simple expression parser, while variables, looping, and file I/O are provided by the shell. This offloads the script processing onto the shell, which already exists, freeing me from needing to re-invent the wheel, and allowing me to focus on SPFFL's core mathematical competency. Examples are shown below; the following example prints a multiplication table for *F*7.
+* SPFFL has no scripting language of its own. While SPFFL is a subroutine library, there is also a `spiff` executable which provides a command-line interface to most routines. `spiff` includes a simple expression parser, while variables, looping, and file I/O are provided by the shell. This offloads the script processing onto the shell, which already exists, freeing me from needing to re-invent the wheel, and allowing me to focus on SPFFL's core mathematical competency. Examples are shown below; the following example prints a multiplication table for F_7.
 
 Script file:
 ```bash
@@ -53,10 +53,10 @@ SPFFL has been run on Linux 2.4 and Solaris 5.8, compiled by GCC 3.3 and above. 
 Data types include:
 
 * Integers, residue class rings (finite fields when the modulus is a prime number), quotient fields (small rationals).
-* Polynomials with coefficients in *F*_p_.
-* Residue class rings for polynomials with coefficients in *F*_p_ (finite fields when the modulus is an irreducible polynomial), quotient fields (rational functions).
-* Polynomials with coefficients in *F*_q_.
-Residue class rings for polynomials with coefficients in *F*_q_ (finite fields when the modulus is an irreducible polynomial), quotient fields (rational functions).
+* Polynomials with coefficients in F_p.
+* Residue class rings for polynomials with coefficients in F_p (finite fields when the modulus is an irreducible polynomial), quotient fields (rational functions).
+* Polynomials with coefficients in F_q.
+Residue class rings for polynomials with coefficients in F_q (finite fields when the modulus is an irreducible polynomial), quotient fields (rational functions).
 * Thus, double extensions are supported, with tools for embedding double extensions into single extensions.
 
 # Data types in detail
