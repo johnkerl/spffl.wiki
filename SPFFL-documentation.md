@@ -249,9 +249,11 @@ Update in 2023: I'm taking the opportunity to update SPFFL in terms of CMake and
 
 # Availability
 
-SPFFL is released under the terms of the GNU General Public License (GPL). Please see the file `COPYING` for more details. Also please visit www.gnu.org.
+SPFFL is released under the terms of the 2-Clause BSD license.
 
 SPFFL has been run on Linux 2.4 and Solaris 5.8, compiled by GCC 3.3 and above. It uses C++ templates; it uses GCC's `long long` in a few spots. It should run on any Unix with a GCC.
+
+Update 2023: I've run this on MacOS with CMake. It also runs on Linux in a Continuous Integration job.
 
 # Contact information
 John Kerl 
